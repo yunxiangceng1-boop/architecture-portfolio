@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #111;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #fff;
+}
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { color: white; background: #111; }
+
+.page-shell {
+  width: min(100%, 1680px);
+  margin: 0 auto;
+  padding-inline: clamp(1rem, 2.5vw, 2.75rem);
+}
+
+.eyebrow {
+  font-size: .67rem;
+  line-height: 1;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+.display-title {
+  font-size: clamp(4rem, 11vw, 11rem);
+  font-weight: 600;
+  line-height: .78;
+  letter-spacing: -.085em;
+}
+
+.image-surface img { display: block; width: 100%; height: 100%; }
+.project-image { cursor: zoom-in; }
+.project-image img { transition: transform 600ms cubic-bezier(.2,.7,.2,1); }
+.project-image:hover img { transform: scale(1.008); }

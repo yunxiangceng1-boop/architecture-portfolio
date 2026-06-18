@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.tools/
+.vercel/
+.image-review/
+.docx-review/
+*.log
+
+# Original portfolio source folders stay local.
+/1垂直峡谷——高层综合体设计/
+/folding up 城中村背景下的康乐纺织村改造设计/
+/Hidden with the Tide 随潮隐筑”白洋淀鸻鹬驿站地景建筑协同设计/
+/TOD导向下的地空复合文化科技综合体/
+/Tracking Traces Through Stone Gaps 南京石头城博物馆入口设计/
+/Waterfront Habitat/
+/个人资料/
+/乡垣未改 故梁新筑——老屋改造/
+/多式联运视角下珠江新城eVTOL-TOD综合交通枢纽规划设计/
+/居艺共生·青禾里居住区规划/
+/戏剧工坊设计/
+/昆明福保半岛度假酒店设计/
+/绿影铜韵长忆园功勋教师纪念园及小型校园综合体设计/
+/读田识景Reading the Fields-基于乡村振兴背景下的叙事性图书馆设计/
+/适老食坊·绿廊耘心耕趣助餐坊设计/

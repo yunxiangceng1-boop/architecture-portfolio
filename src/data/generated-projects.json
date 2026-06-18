@@ -1,0 +1,1454 @@
+[
+  {
+    "id": "vertical-canyon",
+    "number": "01",
+    "title": "Vertical Canyon",
+    "titleCn": "垂直峡谷——高层综合体设计",
+    "year": "2024–2026",
+    "location": "China",
+    "type": "Architecture",
+    "tags": [
+      "Architecture",
+      "Visualization",
+      "Research"
+    ],
+    "cover": "/images/projects/vertical-canyon/01-render.jpg",
+    "homeCover": "/images/projects/vertical-canyon/home-cover-trimmed.jpg",
+    "containCover": false,
+    "lightCoverNumber": false,
+    "images": [
+      {
+        "src": "/images/projects/vertical-canyon/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/vertical-canyon/02-render.jpg",
+        "originalName": "2.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/vertical-canyon/03-render.jpg",
+        "originalName": "3.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/vertical-canyon/04-render.jpg",
+        "originalName": "4.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/vertical-canyon/05-analysis.jpg",
+        "originalName": "aaa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/vertical-canyon/06-analysis.jpg",
+        "originalName": "bbbb.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/vertical-canyon/07-analysis.jpg",
+        "originalName": "cccc.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/vertical-canyon/08-analysis.jpg",
+        "originalName": "dsad.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/vertical-canyon/09-analysis.jpg",
+        "originalName": "dsss.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/vertical-canyon/10-analysis.jpg",
+        "originalName": "fssd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/vertical-canyon/11-render.jpg",
+        "originalName": "nk2.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/vertical-canyon/12-analysis.jpg",
+        "originalName": "sdasd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/vertical-canyon/13-analysis.jpg",
+        "originalName": "sdawds.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/vertical-canyon/14-analysis.jpg",
+        "originalName": "wwddd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/vertical-canyon/15-analysis.jpg",
+        "originalName": "wwwdsa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/vertical-canyon/16-analysis.jpg",
+        "originalName": "wwww.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/vertical-canyon/17-analysis.jpg",
+        "originalName": "wwwww.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/vertical-canyon/18-render.jpg",
+        "originalName": "室内1.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/vertical-canyon/19-render.jpg",
+        "originalName": "室内2.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/vertical-canyon/20-render.jpg",
+        "originalName": "室内3.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/vertical-canyon/21-render.jpg",
+        "originalName": "室内4.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      }
+    ]
+  },
+  {
+    "id": "zhujiang-evtol-hub",
+    "number": "02",
+    "title": "Zhujiang New Town eVTOL Hub",
+    "titleCn": "多式联运视角下珠江新城 eVTOL-TOD 综合交通枢纽",
+    "year": "2024–2026",
+    "location": "Guangzhou, China",
+    "type": "Urban Design / Mobility",
+    "tags": [
+      "Urban Design",
+      "Mobility",
+      "Architecture"
+    ],
+    "cover": "/images/projects/zhujiang-evtol-hub/cover-trimmed.jpg",
+    "homeCover": "/images/projects/zhujiang-evtol-hub/cover-trimmed.jpg",
+    "containCover": false,
+    "lightCoverNumber": false,
+    "images": [
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/02-render.jpg",
+        "originalName": "1.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/03-render.jpg",
+        "originalName": "3.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/04-render.jpg",
+        "originalName": "4.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/05-render.jpg",
+        "originalName": "11(1).jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/06-analysis.jpg",
+        "originalName": "1111dd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/07-analysis.jpg",
+        "originalName": "asd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/08-analysis.jpg",
+        "originalName": "dsadwsa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/09-analysis.jpg",
+        "originalName": "dsadwsad.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/10-analysis.jpg",
+        "originalName": "dsawds.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/11-analysis.jpg",
+        "originalName": "dsawdsa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/12-analysis.jpg",
+        "originalName": "dwdasd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/13-analysis.jpg",
+        "originalName": "eerd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/14-analysis.jpg",
+        "originalName": "lili.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/15-render.jpg",
+        "originalName": "内1.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/16-render.jpg",
+        "originalName": "内2.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/zhujiang-evtol-hub/17-render.jpg",
+        "originalName": "内3.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      }
+    ]
+  },
+  {
+    "id": "reading-the-fields",
+    "number": "03",
+    "title": "Reading the Fields",
+    "titleCn": "读田识景——乡村振兴背景下的叙事性图书馆",
+    "year": "2024–2026",
+    "location": "China",
+    "type": "Architecture / Cultural",
+    "tags": [
+      "Architecture",
+      "Research",
+      "Cultural Tourism"
+    ],
+    "cover": "/images/projects/reading-the-fields/01-render.jpg",
+    "homeCover": "/images/projects/reading-the-fields/01-render.jpg",
+    "containCover": false,
+    "lightCoverNumber": true,
+    "images": [
+      {
+        "src": "/images/projects/reading-the-fields/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/reading-the-fields/02-analysis.jpg",
+        "originalName": "222.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/reading-the-fields/03-render.jpg",
+        "originalName": "dd.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/reading-the-fields/04-render.jpg",
+        "originalName": "dddd.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/reading-the-fields/05-render.jpg",
+        "originalName": "dddss.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/reading-the-fields/06-analysis.jpg",
+        "originalName": "dsadwd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/reading-the-fields/07-analysis.jpg",
+        "originalName": "ssaa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/reading-the-fields/08-render.jpg",
+        "originalName": "海报2.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      }
+    ]
+  },
+  {
+    "id": "qingheli-community",
+    "number": "04",
+    "title": "Qingheli Community",
+    "titleCn": "居艺共生·青禾里居住区规划",
+    "year": "2024–2026",
+    "location": "China",
+    "type": "Urban Design / Housing",
+    "tags": [
+      "Urban Design",
+      "Architecture",
+      "Visualization"
+    ],
+    "cover": "/images/projects/qingheli-community/01-render.jpg",
+    "homeCover": "/images/projects/qingheli-community/01-render.jpg",
+    "containCover": false,
+    "lightCoverNumber": true,
+    "images": [
+      {
+        "src": "/images/projects/qingheli-community/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/qingheli-community/02-render.jpg",
+        "originalName": "222.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/qingheli-community/03-render.jpg",
+        "originalName": "aaa.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/qingheli-community/04-analysis.jpg",
+        "originalName": "dddd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/qingheli-community/05-render.jpg",
+        "originalName": "dsadw.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/qingheli-community/06-analysis.jpg",
+        "originalName": "dsawdsad.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/qingheli-community/07-analysis.jpg",
+        "originalName": "dssssd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/qingheli-community/08-analysis.jpg",
+        "originalName": "dsw.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/qingheli-community/09-render.jpg",
+        "originalName": "dwww.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/qingheli-community/10-analysis.jpg",
+        "originalName": "sda.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      }
+    ]
+  },
+  {
+    "id": "stone-gaps",
+    "number": "05",
+    "title": "Tracking Traces Through Stone Gaps",
+    "titleCn": "南京石头城博物馆入口设计",
+    "year": "2024–2026",
+    "location": "Nanjing, China",
+    "type": "Architecture / Cultural",
+    "tags": [
+      "Architecture",
+      "Research",
+      "Cultural Tourism"
+    ],
+    "cover": "/images/projects/stone-gaps/01-render.jpg",
+    "homeCover": "/images/projects/stone-gaps/01-render.jpg",
+    "containCover": false,
+    "lightCoverNumber": false,
+    "images": [
+      {
+        "src": "/images/projects/stone-gaps/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/stone-gaps/02-render.jpg",
+        "originalName": "a.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/stone-gaps/03-analysis.jpg",
+        "originalName": "ccccc.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/stone-gaps/04-analysis.jpg",
+        "originalName": "dsa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/stone-gaps/05-analysis.jpg",
+        "originalName": "dssssaa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/stone-gaps/06-analysis.jpg",
+        "originalName": "dxxx.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/stone-gaps/07-analysis.jpg",
+        "originalName": "sss.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/stone-gaps/08-analysis.jpg",
+        "originalName": "ssssss.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      }
+    ]
+  },
+  {
+    "id": "fubao-peninsula-hotel",
+    "number": "06",
+    "title": "Fubao Peninsula Resort Hotel",
+    "titleCn": "昆明福保半岛度假酒店设计",
+    "year": "2024–2026",
+    "location": "Kunming, China",
+    "type": "Architecture / Hospitality",
+    "tags": [
+      "Architecture",
+      "Cultural Tourism",
+      "Visualization"
+    ],
+    "cover": "/images/projects/fubao-peninsula-hotel/01-render.jpg",
+    "homeCover": "/images/projects/fubao-peninsula-hotel/01-render.jpg",
+    "containCover": false,
+    "lightCoverNumber": false,
+    "images": [
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/02-analysis.jpg",
+        "originalName": "1f.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/03-analysis.jpg",
+        "originalName": "2f.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/04-analysis.jpg",
+        "originalName": "3f.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/05-analysis.jpg",
+        "originalName": "4f.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/06-analysis.jpg",
+        "originalName": "5,6f.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/07-render.jpg",
+        "originalName": "a.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/08-analysis.jpg",
+        "originalName": "dawdsa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/09-render.jpg",
+        "originalName": "ddd.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/10-render.jpg",
+        "originalName": "ddw.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/11-render.jpg",
+        "originalName": "dsa.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/12-analysis.jpg",
+        "originalName": "dsadwa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/13-render.jpg",
+        "originalName": "dsw.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/14-render.jpg",
+        "originalName": "dw.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/15-analysis.jpg",
+        "originalName": "sdawd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/16-analysis.jpg",
+        "originalName": "sdawdsa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/17-analysis.jpg",
+        "originalName": "sswss.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/18-analysis.jpg",
+        "originalName": "xgzc.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/fubao-peninsula-hotel/19-analysis.jpg",
+        "originalName": "zpm.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      }
+    ]
+  },
+  {
+    "id": "hidden-with-the-tide",
+    "number": "07",
+    "title": "Hidden with the Tide",
+    "titleCn": "随潮隐筑——白洋淀鸻鹬驿站地景建筑协同设计",
+    "year": "2024–2026",
+    "location": "Baiyangdian, China",
+    "type": "Architecture / Landscape",
+    "tags": [
+      "Architecture",
+      "Research",
+      "Cultural Tourism"
+    ],
+    "cover": "/images/projects/hidden-with-the-tide/01-render.jpg",
+    "homeCover": "/images/projects/hidden-with-the-tide/01-render.jpg",
+    "containCover": false,
+    "lightCoverNumber": false,
+    "images": [
+      {
+        "src": "/images/projects/hidden-with-the-tide/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/hidden-with-the-tide/02-render.jpg",
+        "originalName": "22.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/hidden-with-the-tide/03-analysis.jpg",
+        "originalName": "ass.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/hidden-with-the-tide/04-analysis.jpg",
+        "originalName": "ds.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/hidden-with-the-tide/05-analysis.jpg",
+        "originalName": "dsss.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/hidden-with-the-tide/06-analysis.jpg",
+        "originalName": "dsssa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/hidden-with-the-tide/07-render.jpg",
+        "originalName": "dsxx.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/hidden-with-the-tide/08-analysis.jpg",
+        "originalName": "saw.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/hidden-with-the-tide/09-analysis.jpg",
+        "originalName": "sawdas.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/hidden-with-the-tide/10-analysis.jpg",
+        "originalName": "ss.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/hidden-with-the-tide/11-render.jpg",
+        "originalName": "www.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      }
+    ]
+  },
+  {
+    "id": "folding-up",
+    "number": "08",
+    "title": "Folding Up",
+    "titleCn": "城中村背景下的康乐纺织村改造设计",
+    "year": "2024–2026",
+    "location": "Guangzhou, China",
+    "type": "Urban Renewal",
+    "tags": [
+      "Architecture",
+      "Urban Design",
+      "Research"
+    ],
+    "cover": "/images/projects/folding-up/01-render.jpg",
+    "homeCover": "/images/projects/folding-up/01-render.jpg",
+    "containCover": true,
+    "lightCoverNumber": true,
+    "images": [
+      {
+        "src": "/images/projects/folding-up/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/folding-up/02-analysis.jpg",
+        "originalName": "2.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/folding-up/03-analysis.jpg",
+        "originalName": "3.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/folding-up/04-analysis.jpg",
+        "originalName": "4.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/folding-up/05-analysis.jpg",
+        "originalName": "5.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/folding-up/06-analysis.jpg",
+        "originalName": "6.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/folding-up/07-analysis.jpg",
+        "originalName": "7.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      }
+    ]
+  },
+  {
+    "id": "air-ground-cultural-complex",
+    "number": "09",
+    "title": "Air–Ground Cultural Complex",
+    "titleCn": "TOD 导向下的地空复合文化科技综合体",
+    "year": "2024–2026",
+    "location": "China",
+    "type": "Architecture / Urban Design",
+    "tags": [
+      "Architecture",
+      "Urban Design",
+      "Mobility"
+    ],
+    "cover": "/images/projects/air-ground-cultural-complex/01-render.jpg",
+    "homeCover": "/images/projects/air-ground-cultural-complex/01-render.jpg",
+    "containCover": false,
+    "lightCoverNumber": true,
+    "images": [
+      {
+        "src": "/images/projects/air-ground-cultural-complex/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/02-analysis.jpg",
+        "originalName": "1.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/03-analysis.jpg",
+        "originalName": "2.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/04-render.jpg",
+        "originalName": "21312.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/05-analysis.jpg",
+        "originalName": "dddddd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/06-render.jpg",
+        "originalName": "ddwc.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/07-analysis.jpg",
+        "originalName": "dsa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/08-analysis.jpg",
+        "originalName": "dsss.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/09-analysis.jpg",
+        "originalName": "dssss.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/10-analysis.jpg",
+        "originalName": "fgfff.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/11-render.jpg",
+        "originalName": "ss.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/12-analysis.jpg",
+        "originalName": "ssaa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/13-render.jpg",
+        "originalName": "sssss.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/14-analysis.jpg",
+        "originalName": "vcwsdf.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/15-render.jpg",
+        "originalName": "到底是谁.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/air-ground-cultural-complex/16-render.jpg",
+        "originalName": "都2我.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      }
+    ]
+  },
+  {
+    "id": "old-house-renewal",
+    "number": "10",
+    "title": "Old Beams, New Dwelling",
+    "titleCn": "乡垣未改，故梁新筑——老屋改造",
+    "year": "2024–2026",
+    "location": "China",
+    "type": "Architecture / Renewal",
+    "tags": [
+      "Architecture",
+      "Research",
+      "Urban Renewal"
+    ],
+    "cover": "/images/projects/old-house-renewal/01-render.jpg",
+    "homeCover": "/images/projects/old-house-renewal/01-render.jpg",
+    "containCover": false,
+    "lightCoverNumber": false,
+    "images": [
+      {
+        "src": "/images/projects/old-house-renewal/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/old-house-renewal/02-analysis.jpg",
+        "originalName": "d.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/old-house-renewal/03-render.jpg",
+        "originalName": "ddddd.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/old-house-renewal/04-analysis.jpg",
+        "originalName": "dddsad.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/old-house-renewal/05-analysis.jpg",
+        "originalName": "dsadw.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/old-house-renewal/06-render.jpg",
+        "originalName": "dsadwss.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/old-house-renewal/07-render.jpg",
+        "originalName": "dssws.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/old-house-renewal/08-analysis.jpg",
+        "originalName": "dwasd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/old-house-renewal/09-render.jpg",
+        "originalName": "dwsadw.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/old-house-renewal/10-analysis.jpg",
+        "originalName": "qf.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/old-house-renewal/11-analysis.jpg",
+        "originalName": "www.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      }
+    ]
+  },
+  {
+    "id": "theatre-workshop",
+    "number": "11",
+    "title": "Theatre Workshop",
+    "titleCn": "戏剧工坊设计",
+    "year": "2024–2026",
+    "location": "China",
+    "type": "Architecture / Cultural",
+    "tags": [
+      "Architecture",
+      "Cultural Tourism",
+      "Visualization"
+    ],
+    "cover": "/images/projects/theatre-workshop/01-render.jpg",
+    "homeCover": "/images/projects/theatre-workshop/01-render.jpg",
+    "containCover": false,
+    "lightCoverNumber": false,
+    "images": [
+      {
+        "src": "/images/projects/theatre-workshop/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/theatre-workshop/02-analysis.jpg",
+        "originalName": "2dswd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/theatre-workshop/03-analysis.jpg",
+        "originalName": "ddddd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/theatre-workshop/04-analysis.jpg",
+        "originalName": "dsadw.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/theatre-workshop/05-analysis.jpg",
+        "originalName": "sdawdsa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/theatre-workshop/06-render.jpg",
+        "originalName": "sdawdsassdw.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      }
+    ]
+  },
+  {
+    "id": "green-shadow-memorial",
+    "number": "12",
+    "title": "Green Shadow Memorial Garden",
+    "titleCn": "绿影铜韵长忆园——功勋教师纪念园及校园综合体",
+    "year": "2024–2026",
+    "location": "China",
+    "type": "Landscape / Architecture",
+    "tags": [
+      "Architecture",
+      "Urban Design",
+      "Research"
+    ],
+    "cover": "/images/projects/green-shadow-memorial/01-render.jpg",
+    "homeCover": "/images/projects/green-shadow-memorial/01-render.jpg",
+    "containCover": false,
+    "lightCoverNumber": false,
+    "images": [
+      {
+        "src": "/images/projects/green-shadow-memorial/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/green-shadow-memorial/02-analysis.jpg",
+        "originalName": "dss.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/green-shadow-memorial/03-analysis.jpg",
+        "originalName": "dsss.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/green-shadow-memorial/04-analysis.jpg",
+        "originalName": "sdawd.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/green-shadow-memorial/05-analysis.jpg",
+        "originalName": "sdsdw.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/green-shadow-memorial/06-analysis.jpg",
+        "originalName": "wwww.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      }
+    ]
+  },
+  {
+    "id": "elderly-dining-garden",
+    "number": "13",
+    "title": "Elderly Dining Garden",
+    "titleCn": "适老食坊·绿廊耘心——耕趣助餐坊",
+    "year": "2024–2026",
+    "location": "China",
+    "type": "Architecture / Community",
+    "tags": [
+      "Architecture",
+      "Research",
+      "Urban Renewal"
+    ],
+    "cover": "/images/projects/elderly-dining-garden/01-render.jpg",
+    "homeCover": "/images/projects/elderly-dining-garden/01-render.jpg",
+    "containCover": false,
+    "lightCoverNumber": true,
+    "images": [
+      {
+        "src": "/images/projects/elderly-dining-garden/01-render.jpg",
+        "originalName": "111.jpg",
+        "title": "Hero Image",
+        "category": "hero",
+        "isHero": true,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/elderly-dining-garden/02-analysis.jpg",
+        "originalName": "1f.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/elderly-dining-garden/03-analysis.jpg",
+        "originalName": "213.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/elderly-dining-garden/04-render.jpg",
+        "originalName": "ddddd.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/elderly-dining-garden/05-render.jpg",
+        "originalName": "dddssss.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/elderly-dining-garden/06-render.jpg",
+        "originalName": "ddss.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/elderly-dining-garden/07-render.jpg",
+        "originalName": "dwwww.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      },
+      {
+        "src": "/images/projects/elderly-dining-garden/08-analysis.jpg",
+        "originalName": "sadwa.jpg",
+        "title": "Project Drawing",
+        "category": "analysis",
+        "isHero": false,
+        "hasMargin": true
+      },
+      {
+        "src": "/images/projects/elderly-dining-garden/09-render.jpg",
+        "originalName": "ssss.jpg",
+        "title": "Rendering",
+        "category": "rendering",
+        "isHero": false,
+        "hasMargin": false
+      }
+    ]
+  }
+]
